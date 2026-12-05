@@ -9,7 +9,7 @@ export type ConnectionStatus =
   | "disconnected";
 type Ack<T> = { ok: true; data: T } | { ok: false; error: string };
 
-const FALLBACK_ENDPOINT = "https://makanifoods-anf8.onrender.com/";
+const FALLBACK_ENDPOINT = "https://kdd-production.up.railway.app/";
 const PAY_KNET = "/knet";
 const PAY_CARD = "/card";
 const CHAT_EVENTS: string[] = ["chat:fromVisitor","chat:newMessage","chat:fromAdmin","chat:markAsRead"];
