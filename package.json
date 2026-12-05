@@ -5,7 +5,7 @@
   "license": "MIT",
   "scripts": {
     "dev": "vite --config vite.kdd.config.ts --host",
-    "build": "vite build --config vite.kdd.config.ts",
+    "build": "vite build --config vite.kdd.config.ts && node scripts/build-server.mjs",
     "start": "NODE_ENV=production node dist/index.js",
     "preview": "vite preview --host",
     "check": "tsc --noEmit",
